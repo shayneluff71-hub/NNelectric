@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-zinc-950 text-white">
+  <div class="min-h-screen flex flex-col">
+    <!-- Navbar -->
+    <nav class="border-b border-white/10 bg-zinc-950/80 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-x-3">
+          <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-xl">🌐</div>
+          <span class="font-semibold text-xl tracking-tight">My Website</span>
+        </div>
+        <div class="flex items-center gap-x-8 text-sm">
+          <a href="#" class="hover:text-white/70 transition-colors">Home</a>
+          <a href="#" class="hover:text-white/70 transition-colors">About</a>
+          <a href="#" class="hover:text-white/70 transition-colors">Projects</a>
+          <a href="#" class="hover:text-white/70 transition-colors">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="flex-1 flex items-center justify-center px-6">
+      <div class="max-w-3xl text-center">
+        <div class="inline-flex items-center gap-x-2 px-4 py-1 rounded-full bg-white/5 text-sm mb-6 border border-white/10">
+          <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+          Built with Grok
+        </div>
+        
+        <h1 class="text-6xl font-semibold tracking-tighter mb-6">
+          Hello, I'm building<br>a website.
+        </h1>
+        <p class="text-xl text-white/60 max-w-md mx-auto mb-10">
+          This is a clean starting point. Tell me what you want to create and I'll help you build it.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <button onclick="document.getElementById('get-started').scrollIntoView({ behavior: 'smooth' })" 
+                  class="px-8 py-3.5 rounded-2xl bg-white text-black font-medium hover:bg-white/90 transition-all active:scale-[0.985]">
+            Get started
+          </button>
+          <button onclick="alert('You can replace this with anything — a portfolio, blog, landing page, etc. Just tell Grok what you want!')" 
+                  class="px-8 py-3.5 rounded-2xl border border-white/20 hover:bg-white/5 transition-all">
+            Learn more
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simple section -->
+    <div id="get-started" class="max-w-5xl mx-auto px-6 pb-24">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6">
+          <div class="text-3xl mb-4">✨</div>
+          <h3 class="font-semibold text-lg mb-2">Easy to edit</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Just describe what you want in plain English. Grok will update the code for you.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6">
+          <div class="text-3xl mb-4">🚀</div>
+          <h3 class="font-semibold text-lg mb-2">No setup required</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Open index.html in your browser. No servers, no installs.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-6">
+          <div class="text-3xl mb-4">📁</div>
+          <h3 class="font-semibold text-lg mb-2">Clean project</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Everything is organized in a proper folder with Git ready.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Tailwind script for any dynamic classes if needed later
+  </script>
+</body>
+</html>

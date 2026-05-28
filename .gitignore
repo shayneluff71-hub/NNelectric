@@ -1,0 +1,24 @@
+﻿# Simple website project ignores
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE / Editor folders
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Node / build tools (if you ever add them later)
+node_modules/
+dist/
+build/
+*.log
+
+# Environment / secrets
+.env
+.env.local
+*.pem
